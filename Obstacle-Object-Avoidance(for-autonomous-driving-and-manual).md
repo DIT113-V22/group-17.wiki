@@ -7,6 +7,5 @@ Basic obstacle/object avoidance for both autonomous driving and manual. This wil
 - The car shall turn left or right(depending on the situation) when it encounters an obstacle that is within a safe distance. (autonomous)
 ***
  #### Non-Functional Requirements 
-- The phone will vibrate while braking, to warn the user. (manual)
-- The phone will send an emergency message to the user. 
+- The app will display any changes in direction that the user's car makes. 
 ***
