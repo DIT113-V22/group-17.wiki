@@ -8,7 +8,7 @@ The overall GUI of the android app.
 ***
  #### Non-Functional Requirements 
 - The app shall have arrows and a stop button for the basic controls of the car. 
-- The app shall have an autonomous driving mode button.
+- The app shall have an autonomous driving mode button. ***
 - The app shall have the option to switch to dark mode
 - The app shall display the distance travelled indicator in metres.
 - The app shall display a speedometer that indicates the speed of the car in m/s.
