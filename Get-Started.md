@@ -1,5 +1,3 @@
-# Getting started
-
 ## Download
 [Mosquitto (MQTT)](https://mosquitto.org/download/)
 
