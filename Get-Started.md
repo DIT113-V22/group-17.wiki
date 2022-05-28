@@ -39,7 +39,7 @@ First, clone the [Group-17](https://github.com/DIT113-V22/group-17) GitHub repos
 ## Android Studio
 - In Android studio’s welcome screen, press “open” and then choose SmartCarApp from group-17 folder found at `group-17/SmartCarApp`
 - Build the project by clicking on the green hammer icon or by pressing `CTRL+F9`.
-- Click on Tools > Device Manager. Click on “Create device” then on “New Hardware Profile” set the screen size to 6,53 inch and the resolution to 1080 x 2340 and ram to 1536 mb. Press “finish”
+- Click on Tools > Device Manager. Click on “Create device” then on “New Hardware Profile” set the screen size to 6,53 inch and the resolution to 1080 x 2340 and ram to 1.53 GB. Press “finish”
 - Run the app with the created device
 
 ## Mosquitto
