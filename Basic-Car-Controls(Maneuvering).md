@@ -8,9 +8,10 @@ Basic car functions such as turning left,right, going forwards/backwards, as wel
 - The car shall drive forward on command.
 - The car shall drive backwards on command
 - The car shall stop on command.
+- The user shall be able to change the speed of the car.
 ***
  #### Non-Functional Requirements 
 - Arrows(for the app) that point in the direction in which the car will move.
 - A stop sign.
-- The user can limit the speed of the car.
+- A speed adjuster for the user to adjust the speed.
 ***
