@@ -8,7 +8,6 @@ Voice commands for controlling the car and giving it instructions
 ***
  #### Non-Functional Requirements 
 - The app shall have a microphone button for the user to click. 
-- The app shall have an option to toggle voice commands off.
 - Speech recognition should recognise a wide variety of foreign English accents.
 - The app should confirm that the input has been reconised
 ***
