@@ -6,7 +6,7 @@
 [SMCE](https://github.com/ItJustWorksTM/smce-gd/releases)
 
 ## Install
-to install follow the guide according to your operating system 
+To install follow the guide according to your operating system 
 
 [Install Mosquitto](https://mosquitto.org/download/)
 
