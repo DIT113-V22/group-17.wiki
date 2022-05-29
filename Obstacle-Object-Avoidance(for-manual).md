@@ -1,6 +1,6 @@
 ***
 ### Summary
-Basic obstacle/object avoidance for both autonomous driving and manual. This will greatly reduce the risk of accidents even in manual mode. If the car detects that the driver is about to crash into an obstacle, it will avoid the obstacle or (depending on the situation) stop before crashing into it.
+Basic obstacle/object avoidance while driving the car. This will greatly reduce the risk of accidents while driving by minimizing potential human errors. If the car detects that the driver is about to crash into an obstacle, it will avoid the obstacle by stopping before it crashes.
 ***
 #### Functional Requirements 
 - The car shall stop when the front sensor detects an object to avoid collision.
