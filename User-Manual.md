@@ -35,7 +35,17 @@ Displays the current speed of the car in meters per second(m/s)
 
 <img  microphone src="https://user-images.githubusercontent.com/81224841/170864829-9b26107c-8878-4842-b805-7aa25cb2c8d2.png" width="200">
 
-Upon activation takes voice inputs.
+Upon activation takes voice inputs. The simple voice commands are:
+* Turn left (the car rotates left and goes forward)
+* Turn right (the car rotates right and goes forward)
+* Go forward (the car goes forward)
+* Go backwards (the car goes backwards)
+
+There are also more advanced commands such as:
+* Go x(e.g 10) meters forward
+* Go x meters left(the car rotates left and goes x meters forward)
+* Go x meters right 
+
 
 <img Voice_navigator src="https://user-images.githubusercontent.com/81224841/170864951-a50b15a1-d8fd-4df0-a76f-5ae18ec988ac.png" width="200">
 
