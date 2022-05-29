@@ -11,4 +11,5 @@ The overall GUI of the android app.
 - The app shall have the option to switch to dark mode
 - The app shall display the distance travelled indicator in meters(m).
 - The app shall display a speedometer that indicates the speed of the car in meters per second (m/s).
+- The app shall show user information.
 ***
