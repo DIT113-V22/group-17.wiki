@@ -2,55 +2,54 @@ This is the user manual for the Android app. It contains instructions on the dif
 ## Navigation Bar
 The navigation bar can be found at the bottom of the screens. It is used to navigate between the different screens in the app — [Home screen](home-screen), [Profile screen](profile-screen) and [Settings screen](settings-screen).
  
-<img NavArrow src="https://user-images.githubusercontent.com/81224841/170833246-b6b6a222-4f82-442a-82af-e7e996eb8160.png" width="200">
+<img NavArrow src="https://user-images.githubusercontent.com/81224841/170864647-6afdc668-3995-4e93-907f-4f768049d0bc.png" width="200">
 
 ## Home Screen
 This is the main page of the app, it contains all functionality that is directly related to the car like the controller, camera feed, speedometer, etc.
 
-<img Home_page src="https://user-images.githubusercontent.com/81224841/170833627-7340978d-fd02-4357-890e-e853117c0e14.png" width="200"> &nbsp;&nbsp;&nbsp;&nbsp; <img Home_page_dark src="https://user-images.githubusercontent.com/81224841/170819761-5d8957e7-f8c0-45e6-8386-5ed82ab583f0.png" width="200"> 
-
-### Auto drive Switch
-Upon activation enables the auto drive feature of the car. The auto drive feature makes the car go forwards till it senses an object, at which point the car changes its direction of movement. Can be clicked once more to turn off auto drive and use manual control. 
-
-<img auto_drive src="https://user-images.githubusercontent.com/81224841/170832665-c0a41054-9f50-47c8-a724-bc8a56f00cf7.png" width="200">
+<img Home_page src="https://user-images.githubusercontent.com/81224841/170864682-431105b8-731f-4c85-b5e3-2b73e01991ae.png" width="200"> &nbsp;&nbsp;&nbsp;&nbsp; <img Home_page_dark src="https://user-images.githubusercontent.com/81224841/170864699-5e351d88-15a3-4554-82b7-808a331e6549.png" width="200"> 
 
 ### Max speed adjuster
 
 Increases(+) and decreases(-) the maximum speed the car can attain by 10% when the respective buttons are clicked. Set default is 70% and there is a maximum of 100%. 
 
-<img max_speed src="https://user-images.githubusercontent.com/81224841/170832677-b12d1755-54ac-4a7c-b957-fc4722017f0f.png" width="200">
+<img max_speed src="https://user-images.githubusercontent.com/81224841/170864726-72351f8c-5aa7-4bb7-b0b8-e690a86716ce.png" width="200">
 
 ### Camera Feed
 
 Displays the view captured by the front facing camera of the car to allow the users to watch the surroundings while controlling the car.
 
-<img camera_feed src="https://user-images.githubusercontent.com/81224841/170832591-5ddae3a1-18aa-440d-92d3-09c3e086157b.png" width="200">
+<img camera_feed src="https://user-images.githubusercontent.com/81224841/170864769-108e6c07-fb40-4dab-9821-f0117842d66d.png" width="200">
 
 ### Odometer
 Displays the total distance travelled by the car in meters(m).
 
-<img odometer src="https://user-images.githubusercontent.com/81224841/170832731-47a5f6ce-972e-46e2-9834-d3e2256b563a.png" width="200">
+<img odometer src="https://user-images.githubusercontent.com/81224841/170864798-208c4586-74b3-4c6d-92a9-a9ad341065fe.png" width="200">
 
 ### Speedometer 
 Displays the current speed of the car in meters per second(m/s)
 
-<img speedometer src="https://user-images.githubusercontent.com/81224841/170832737-7d40102a-2825-41fe-8f17-c006f4d39901.png" width="200">
+<img speedometer src="https://user-images.githubusercontent.com/81224841/170864814-bc538478-c6d6-4b96-a7af-7edd92297cce.png" width="200">
 
 ### Microphone
+
+<img  microphone src="https://user-images.githubusercontent.com/81224841/170864829-9b26107c-8878-4842-b805-7aa25cb2c8d2.png" width="200">
+
 Upon activation takes voice inputs.
 
-<img  Voice_navigator src="https://user-images.githubusercontent.com/81224841/170829461-bd4f0d3e-517c-45a2-a7a6-68f322e13d0c.png" width="200">
+<img Voice_navigator src="https://user-images.githubusercontent.com/81224841/170864951-a50b15a1-d8fd-4df0-a76f-5ae18ec988ac.png" width="200">
+
 
 The inputs are then used to control the car.
 
-<img  Home_page_moving src="https://user-images.githubusercontent.com/81224841/170829483-3d8aa58b-5da3-428e-be05-1bc33d5b1f45.png" width="200">
+<img  Home_page_moving src="https://user-images.githubusercontent.com/81224841/170865019-faf2effc-9e5f-424c-b0c8-1faffe5e8642.png" width="200">
 
 ### Arrows and Stop Button
 The arrows are press and hold buttons that are used to make the car go forward, go backward, turn left and turn right. The car stops if the buttons are released after being pressed.
 
 The stop button stops the car when pressed.
 
-<img auto_drive src="https://user-images.githubusercontent.com/81224841/170833272-78d495af-bbe8-451e-af4e-f5d592fd313a.png" width="200">
+<img arrowAndStop src="https://user-images.githubusercontent.com/81224841/170865067-23a79801-5166-4c51-a89d-3931becc63a6.png" width="200">
 
 ## Profile Screen
 This screen shows the personal information of registered users once they have logged in to their accounts. 
