@@ -4,7 +4,6 @@ Basic obstacle/object avoidance for both autonomous driving and manual. This wil
 ***
 #### Functional Requirements 
 - The car shall stop when the front sensor detects an object to avoid collision.
-- The car shall turn left or right(depending on the situation) when it encounters an obstacle that is within a safe distance. (autonomous)
 ***
  #### Non-Functional Requirements 
 - The user should be able to test the car in an emulated city environment.
