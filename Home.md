@@ -13,4 +13,4 @@ Welcome to the group-17 wiki!
 
   [MQTT Connection](https://github.com/DIT113-V22/group-17/wiki/MQTT-Connection)
 
-  [Obstacle Object Avoidance(for autonomous driving and manual)](https://github.com/DIT113-V22/group-17/wiki/Obstacle-Object-Avoidance(for-autonomous-driving-and-manual))
+  [Obstacle Object Avoidance(manual and voice control)](https://github.com/DIT113-V22/group-17/wiki/Obstacle-Object-Avoidance(manual-and-voice-control)))
